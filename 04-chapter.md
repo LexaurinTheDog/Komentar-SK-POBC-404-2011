@@ -187,6 +187,12 @@ Ustanovenie taxatívne vymenúva okruh osôb oprávnených na udelenie trvalého
 
 Žiadosť o udelenie trvalého pobytu na päť rokov
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sža/43/2015](https://obcan.justice.sk/content/public/item/64d19edf-fde5-4420-8b06-5da327255a94) — 25. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sža-43-2015.md)
+  > „Zo znenia a systematiky ustanovení zák. č. 404/2011 Z.z. upravujúcich trvalý pobyt a tolerovaný pobyt vyplýva, že štátny príslušníci tretích krajín podľa § 43 ods. 1 písm. a) zák. č. 404/2011 Z. z. môžu svoj pobyt na území Slovenskej republiky legalizovať udelením trvalého pobytu.“
+  *Poznámka:* Rozhodnutie sa vzťahuje k tolerovanému pobytu podľa vtedajšieho § 58 ods. 2 písm. b), dnes § 58 ods. 1 písm. b).
+
 ### § 44
 
 > (1) Žiadosť o udelenie trvalého pobytu na päť rokov podáva štátny príslušník tretej krajiny osobne na zastupiteľskom úrade alebo osobne na policajnom útvare. Štátny príslušník tretej krajiny podľa § 43 ods. 1 písm. e) nemusí podať žiadosť o udelenie trvalého pobytu na päť rokov osobne. Za štátneho príslušníka tretej krajiny podľa § 43 písm. a) a d), ktorý pre bezvládnosť nemôže osobne podať žiadosť o udelenie trvalého pobytu na päť rokov, môže podať žiadosť rodinný príslušník štátneho príslušníka tretej krajiny, s ktorým žiada zlúčenie rodiny. Orgán, ktorý žiadosť prijal, vydá žiadateľovi v deň podania žiadosti potvrdenie o jej prijatí. Žiadosť o udelenie trvalého pobytu na päť rokov môže štátny príslušník tretej krajiny podať osobne aj na policajnom útvare, ak
@@ -352,6 +358,14 @@ Spoločné ustanovenia o trvalom pobyte na päť rokov a o trvalom pobyte na neo
 > (4) Ak štátny príslušník tretej krajiny požiadal o zmenu druhu alebo účelu pobytu, jeho pobyt sa na území Slovenskej republiky považuje za oprávnený až do rozhodnutia o tejto žiadosti.
 
 Ustanovenie zjednocuje rozhodovacie kritériá a dôvody zamietnutia spoločné pre oba varianty trvalého pobytu podľa predchádzajúcich paragrafov. Odsek 1 stanovuje hodnotiace hľadiská, ktoré musí policajný útvar zvážiť pri rozhodovaní — ide o klasický test proporcionality kombinujúci verejný záujem (bezpečnosť, verejný poriadok, verejné zdravie) s ochranou súkromia a rodinného života žiadateľa (záujmy dieťaťa, rodinné a osobné pomery, dĺžka pobytu, miera integrácie), čo zodpovedá požiadavkám vyplývajúcim z článku 8 Dohovoru o ochrane ľudských práv a základných slobôd na primeranosť zásahu do rodinného a súkromného života. Zahrnutie stanoviska zastupiteľského úradu (písm. d) prepája toto ustanovenie s pohovorom podľa § 44 ods. 2, ktorého výsledok tu nadobúda reálny rozhodovací význam. Odsek 2 vymenúva dôvody obligatórneho zamietnutia, medzi ktorými má osobitný praktický význam kategória účelového manželstva (písm. d) — teda manželstva uzavretého primárne s cieľom získať pobytové oprávnenie bez reálneho úmyslu viesť manželský život, čo je jav bežne sledovaný a vyšetrovaný cudzineckou políciou pri rodinných zlúčeniach naprieč celou Európskou úniou. Súvisiace písmeno e) rieši formálnu platnosť samotného sobáša podľa hmotnoprávnych predpisov upravujúcich uzavretie manželstva. Písmená f) a g) postihujú predloženie nepravdivých údajov alebo falošných dokladov, čo je štandardný dôvod zamietnutia naprieč celým cudzineckým právom chrániaci integritu správneho konania. Odsek 3 upravuje osobitý, zjednodušený spôsob vybavenia kladného rozhodnutia — na rozdiel od zamietnutia (ktoré si vyžaduje formálne odôvodnené rozhodnutie s možnosťou opravných prostriedkov) sa vyhovenie žiadosti oznamuje len jednoduchým písomným oznámením bez potreby vydania rozhodnutia, čo zjednodušuje administratívu pri väčšine (kladne vybavovaných) prípadov; oznámenie sa navyše zasiela nielen žiadateľovi, ale aj relevantným samosprávnym orgánom podľa miesta pobytu, čo súvisí s evidenčnými a správnymi povinnosťami obcí a samosprávnych krajov voči osobám s trvalým pobytom na ich území. Odsek 4 opakuje už známy princíp ochrany oprávnenosti pobytu počas konania o zmene druhu alebo účelu pobytu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Szak/3/2025](https://obcan.justice.sk/content/public/item/76a6030f-7d09-4db5-8537-ea49a21ec80f) — 25. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Szak-3-2025.md)
+  > „Podľa v danom čase účinného znenia § 48 ods. 2 písm. h) zákona č. 404/2011 Z. z. policajný útvar zamietne žiadosť o udelenie trvalého pobytu, ak stanovisko podľa § 125 ods. 6 obsahuje“
+  >
+  > „nesúhlas s udelením trvalého pobytu. Išlo teda o stav (právnu úpravu), keď samotný nesúhlas s udelením trvalého pobytu (bez ohľadu na jeho dôvod, resp. odôvodnenie, resp. skutočnosť, či bol jeho obsah účastníkovi známy) bol dôvodom pre jeho neudelenie.“
+  *Poznámka:* Rozhodnutie sa týka § 48 ods. 2 písm. h) v znení účinnom v rozhodnom čase, ktorého súladnosť s ústavou posudzoval Ústavný súd SR v náleze PL. ÚS 17/2022; aktuálne znenie toto písmeno neobsahuje.
 
 ### § 49
 

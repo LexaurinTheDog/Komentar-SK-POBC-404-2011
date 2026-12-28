@@ -125,6 +125,13 @@ KONTROLA HRANÍC, VSTUP A VYCESTOVANIE CEZ VONKAJŠIU HRANICU
 PRVÁ HLAVA
 VONKAJŠIA HRANICA
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Szak/3/2025](https://obcan.justice.sk/content/public/item/76a6030f-7d09-4db5-8537-ea49a21ec80f) — 25. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Szak-3-2025.md)
+  > „Z pojmového vymedzenia ohrozenia bezpečnosti štátu [§ 2 ods. 1 písm. l) zákona č. 404/2011 Z. z.] a ohrozenia verejného poriadku [§ 2 ods. 1 písm. m) zákona č. 404/2011 Z. z.] je zrejmý istý obsahový presah, inými slovami jedna právne významná skutočnosť môže napĺňať charakterové znaky oboch druhov ohrozenia.“
+- *NSS SR* [6Sak/6/2023](https://obcan.justice.sk/content/public/item/93cc8aad-583d-4404-96c4-2e16d9ad3f0c) — 21. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-6-2023.md)
+  > „Pokiaľ žalobca poukazoval na svoj zdravotný stav považujúc sa za zraniteľnú osobu a z ktorého dôvodu následne odvodzoval prepustenie zo zaistenia najvyšší správny súd uvádza, že samotný zákon č. 404/2011 Z.z. nevylučuje aj možnosť zaistenia osoby požívajúcej status zraniteľnej osoby (pozri § 2 ods. 7 zákona č. 404/2011 Z.z.), avšak zaistenie zraniteľnej osoby je možné iba v nevyhnutnom prípade a na čo najkratší čas.“
+
 ### § 3
 
 > Kontrola vonkajšej hranice

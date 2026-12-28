@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 10. 2026**). Komentár bol aktualizovaný na znenie účinné od 1. 10. 2026; prepracované boli ustanovenia § 73b (nový § 73b – Digitálny doklad o pobyte). Ďalšie budúce znenia zákona neboli v čase aktualizácie na Slov-Lexe zverejnené. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 10. 2026**). Komentár bol aktualizovaný na znenie účinné od 1. 10. 2026; prepracované boli ustanovenia § 73b (nový § 73b – Digitálny doklad o pobyte). Ďalšie budúce znenia zákona neboli v čase aktualizácie na Slov-Lexe zverejnené. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 
