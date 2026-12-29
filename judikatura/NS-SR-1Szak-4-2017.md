@@ -18,6 +18,11 @@
 >
 > „Žalovaný sa v danom prípade neriadil ustanovením § 89 ods. 5 zák. č. 404/2011 Z.z. a nezisťoval, či je manželka sťažovateľa schopná zložiť finančnú záruku za sťažovateľa.“
 
+**K § 60:**
+
+> „Správny orgán o zániku tolerovaného pobytu sťažovateľa nevydal žiadne deklaratórne rozhodnutie (túto otázku si vyriešil len ako predbežnú v konaní o vyhostení), ktoré by prípadne mohlo byť preskúmateľné súdom (keďže sťažovateľ záver o splnení predpokladov odôvodňujúcich zánik tolerovaného pobytu spochybňuje), napriek tomu, že sa tak nepochybne mení status sťažovateľa, teda jeho práva povinnosti na území Slovenskej republiky.“
+
 ## Citované v komentári
 
 - § 89 — [07-chapter.md](../07-chapter.md)
+- § 60 — [05-chapter.md](../05-chapter.md)

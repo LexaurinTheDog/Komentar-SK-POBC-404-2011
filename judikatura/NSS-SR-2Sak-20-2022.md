@@ -16,6 +16,13 @@
 
 > „V danom prípade nešlo o prechodný ani trvalý pobyt, ale o dlhodobý pobyt, preto nebolo namieste vyžiadať stanovisko SIS podľa § 125 ods. 6 ZoPC, ale posúdiť ohrozenie verejného poriadku zo strany žiadateľky o dlhodobý pobyt, najmä jej mieru ohrozenia, túto aj posúdiť z jej konania a z jeho závažnosti, resp. z nebezpečenstva hroziaceho od sťažovateľky.“
 
+**K § 54:**
+
+> „V danom prípade, však správny orgán nerozhodoval o trvalom ani prechodnom pobyte sťažovateľky, ale rozhodoval o žiadosti sťažovateľky o udelenie dlhodobého pobytu.“
+>
+> „Pokiaľ správny orgán vyžiadal k žiadosti o udelenie dlhodobého pobytu stanovisko podľa § 125 ods. 6 ZoPC konal v rozpore so znením ustanovenia § 125 ods. 6 ZoPC, pretože v danom prípade nešlo o prechodný ani trvalý pobyt, ale o dlhodobý pobyt.“
+
 ## Citované v komentári
 
 - § 125 — [09-chapter.md](../09-chapter.md)
+- § 54 — [04-chapter.md](../04-chapter.md)
