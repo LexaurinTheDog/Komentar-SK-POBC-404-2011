@@ -450,6 +450,11 @@ Osobitné ustanovenia o dlhodobom pobyte
 
 Krátke, ale systematicky dôležité ustanovenie otvára tretí, osobitný oddiel venovaný dlhodobému pobytu, ktorý — ako už bolo uvedené pri § 42 — predstavuje transpozíciu inštitútu postavenia osoby s dlhodobým pobytom v Európskej únii podľa smernice Rady 2003/109/ES. Napriek stručnosti ustanovenie jasne deklaruje kľúčovú vlastnosť tohto titulu — neobmedzenú časovú platnosť, ktorá ho radí po bok trvalého pobytu na neobmedzený čas podľa § 46, avšak s odlišným právnym základom a odlišnými (harmonizovanými) podmienkami udelenia upravenými v nasledujúcich paragrafoch. Dlhodobý pobyt teda nie je len ďalšou kategóriou vnútroštátneho trvalého pobytu, ale samostatným európskym štatútom, ktorého hlavnou pridanou hodnotou je okrem stability postavenia na Slovensku aj možnosť za určitých podmienok legálne sa presťahovať a usadiť v inom členskom štáte Európskej únie (tzv. sekundárna mobilita osôb s dlhodobým pobytom EÚ), čo vnútroštátny trvalý pobyt neposkytuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sža/6/2016](https://obcan.justice.sk/content/public/item/addef6fa-01f5-43ad-b79f-2d88bdbbcb61) — 7. 11. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sža-6-2016.md)
+  > „Neboli pritom na mieste žiadne pochybnosti o tom, že v prípade dlhodobého pobytu, ktorého právny základ je obsahom ustanoveniach §§ 51 až 57 zák. č. 404/2011 Z.z., predstavuje osobitný inštitút, oprávňujúci po splnení tam uvedených predpokladov pobyt cudzincov na území Slovenskej republiky. Prechodný pobyt na účel podnikanie má svoj právny základ v ustanoveniach §§ 22 a 31 až 36 zák. č. 404/2011 Z.z. Podmienky pre udelenie prechodného pobytu a dlhodobého pobytu sú pritom rozdielne.“
+
 ### § 52
 
 > (1) Policajný útvar udelí dlhodobý pobyt, ak nie sú dôvody na zamietnutie žiadosti podľa § 54 ods. 2, štátnemu príslušníkovi tretej krajiny,
