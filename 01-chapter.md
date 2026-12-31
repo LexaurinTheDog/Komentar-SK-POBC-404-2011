@@ -132,6 +132,10 @@ VONKAJŠIA HRANICA
 - *NSS SR* [6Sak/6/2023](https://obcan.justice.sk/content/public/item/93cc8aad-583d-4404-96c4-2e16d9ad3f0c) — 21. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-6-2023.md)
   > „Pokiaľ žalobca poukazoval na svoj zdravotný stav považujúc sa za zraniteľnú osobu a z ktorého dôvodu následne odvodzoval prepustenie zo zaistenia najvyšší správny súd uvádza, že samotný zákon č. 404/2011 Z.z. nevylučuje aj možnosť zaistenia osoby požívajúcej status zraniteľnej osoby (pozri § 2 ods. 7 zákona č. 404/2011 Z.z.), avšak zaistenie zraniteľnej osoby je možné iba v nevyhnutnom prípade a na čo najkratší čas.“
 
+**Opakovanie a účel konania pri posúdení verejného poriadku.** Pri výklade vtedajšieho ods. 1 písm. j) najvyšší súd skúmal, ako osobné správanie žalobcu zasiahlo do riadneho výkonu verejnej správy. Rozhodujúce bolo opakované a cielené uvádzanie nepravdivých údajov pri získavaní pobytu, ktorého účinky pretrvávali. Ojedinelé formálne pochybenie súd od tejto situácie výslovne odlíšil.
+
+*NS SR, rozsudok zo dňa 22. 1. 2013, [1Sža/26/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171984), ECLI:SK:NSSR:2013:6012200474.1.*
+
 ### § 3
 
 > Kontrola vonkajšej hranice

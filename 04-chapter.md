@@ -367,6 +367,10 @@ Ustanovenie zjednocuje rozhodovacie kritériá a dôvody zamietnutia spoločné 
   > „nesúhlas s udelením trvalého pobytu. Išlo teda o stav (právnu úpravu), keď samotný nesúhlas s udelením trvalého pobytu (bez ohľadu na jeho dôvod, resp. odôvodnenie, resp. skutočnosť, či bol jeho obsah účastníkovi známy) bol dôvodom pre jeho neudelenie.“
   *Poznámka:* Rozhodnutie sa týka § 48 ods. 2 písm. h) v znení účinnom v rozhodnom čase, ktorého súladnosť s ústavou posudzoval Ústavný súd SR v náleze PL. ÚS 17/2022; aktuálne znenie toto písmeno neobsahuje.
 
+**Účelové manželstvo a už udelený pobyt.** Ústavný súd použil vtedajší ods. 2 písm. d) v spojení s § 50 ods. 1 písm. a) pri výklade rozsahu ochrany pred vyhostením. Skutočnosť, ktorá by viedla k zamietnutiu žiadosti, podľa neho zostala významná aj po udelení pobytu. Sťažnosť smerovala proti rozsudku vo veci vyhostenia.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2014, [IV. ÚS 297/2014](https://www.ustavnysud.sk/docDownload/3bfd9c47-a665-4262-a815-7fa13e581361).*
+
 ### § 49
 
 > Zánik trvalého pobytu
@@ -392,6 +396,10 @@ Ustanovenie zjednocuje rozhodovacie kritériá a dôvody zamietnutia spoločné 
 > i) štátny príslušník tretej krajiny zomrel alebo bol vyhlásený za mŕtveho.
 
 Paragraf vymenúva dôvody zániku trvalého pobytu, ktorý na rozdiel od jeho zrušenia (upraveného v nasledujúcom § 50) nastáva priamo zo zákona bez potreby konštitutívneho rozhodnutia — ide o objektívne skutočnosti, ktorých naplnenie automaticky ukončuje pobytový status. Písmeno a) zavádza akúsi „prepadnú lehotu" 180 dní na využitie udeleného oprávnenia — ak žiadateľ po udelení trvalého pobytu vôbec nevstúpi na územie Slovenskej republiky, pobyt zaniká, čím sa predchádza akumulácii formálne udelených, ale reálne nevyužívaných pobytových titulov. Písmeno b) rieši dobrovoľné ukončenie pobytu samotným držiteľom, zatiaľ čo písmeno c) upravuje typickú situáciu neplynulého prechodu — ak platnosť päťročného trvalého pobytu uplynie a držiteľ včas nepožiadal o nadväzujúci trvalý pobyt na neobmedzený čas, pôvodný titul jednoducho zanikne, čo motivuje k včasnému podaniu následnej žiadosti (spomeňme, že podľa § 47 ods. 7 sa počas prebiehajúceho konania o žiadosti pôvodný pobyt považuje za platný, čím sa predchádza kolízii tohto ustanovenia s ochranou žiadateľa). Písmená d) a e) reagujú na tresty vyhostenia alebo administratívne vyhostenie, ktoré sú z povahy veci nezlučiteľné s ďalším trvaním pobytového oprávnenia. Písmeno f) rieši situáciu nadobudnutia štátneho občianstva Slovenskej republiky, kedy sa osoba prestáva kvalifikovať ako „štátny príslušník tretej krajiny" a inštitút cudzineckého pobytu sa stáva bezpredmetným — jej postavenie sa ďalej riadi výlučne právom občana. Písmeno g) prepája zánik so zrušením trvalého pobytu podľa § 50 (rozhodnutie o zrušení má za následok zánik samotného pobytu). Písmeno h) rieši prekrytie titulov — ak osoba získa iný pobytový status podľa tohto zákona alebo jej bola udelená medzinárodná či doplnková ochrana, pôvodný trvalý pobyt stráca opodstatnenie, keďže osoba už disponuje novým, aktuálnym právnym základom pobytu. Napokon písmeno i) rieši prirodzený zánik z dôvodu smrti alebo vyhlásenia za mŕtveho.
+
+**Zánik pobytu počas konania o jeho zrušení.** Najvyšší súd poukázal na postup zaznamenaný v správnom spise. Konanie o zrušení trvalého pobytu sa začalo 16. marca 2012. Polícia ho 12. júna 2012 zastavila, pretože trvalý pobyt už zanikol v dôsledku administratívneho vyhostenia podľa vtedajšieho písm. e).
+
+*NS SR, rozsudok zo dňa 22. 1. 2013, [1Sža/26/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171984), ECLI:SK:NSSR:2013:6012200474.1.*
 
 ### § 50
 
@@ -441,6 +449,10 @@ Osobitné ustanovenia o dlhodobom pobyte
   > „Na námietku žalobkyne, že správne orgány mali postupovať podľa § 50 ods. 2 zákona č. 404/2011 Z.z. odvolací súd uvádza, že uvedenej námietke nie je možné vyhovieť, pretože v tomto prípade nejde o zrušenie trvalého pobytu podľa § 50 zákona č. 404/2011 Z.z., ale o zrušenie dlhodobého pobytu podľa § 56 zákona č. 404/2011 Z.z., ktorý sa na § 50 ods. 2 zákona č. 404/2011 Z.z. nevzťahuje a ani neodkazuje.“
 - *NS SR* [10Sža/27/2015](https://obcan.justice.sk/content/public/item/9ccbe07b-d8cc-434f-9ce0-8d402dea9e71) — 23. 6. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sža-27-2015.md)
   > „Skutočnosť, že následne došlo k zastaveniu uvedeného konania, nijako nezbavuje správny orgán posúdiť všetky okolnosti daného prípadu, vrátane okolností, za ktorých došlo k zániku manželstva a to práve z pohľadu posúdenia osoby žalobkyne ako zraniteľnej s poukazom na dopad zrušenia trvalého pobytu práve k jej statusu osoby, ktorá sa cíti byť uvedeným aktom neprimerane dotknutá. Aplikácia ustanovenia § 50 ods.1 písm. e) zákona č. 404/2011 Z. z. o pobyte cudzincov bola s poukazom na okolnosti daného prípadu, ktoré neboli správnymi orgánmi vyhodnotené bola podľa najvyššieho súdu neudržateľná.“
+
+**Dôvod začatia konania a jeho výsledok.** Zistenie účelového manželstva viedlo k začatiu konania o zrušení trvalého pobytu. Ústavný súd pripomenul väzbu ods. 1 písm. a) na dôvody zamietnutia žiadosti. V konkrétnej veci však konanie skončilo zastavením pre skorší zánik pobytu vyhostením. Zo zmienky o písm. d) nemožno vyvodiť, že polícia podľa neho pobyt zrušila.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2014, [IV. ÚS 297/2014](https://www.ustavnysud.sk/docDownload/3bfd9c47-a665-4262-a815-7fa13e581361).*
 
 ### § 51
 

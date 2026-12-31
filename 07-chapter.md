@@ -236,8 +236,30 @@ Ustanovenie tvorí základ celej druhej hlavy a upravuje zaistenie ako najzáva�
   > „Ak má byť pozbavenie osobnej slobody (vo všeobecnosti) oprávnené, rozhodnutie musí byť vydané zákonom stanoveným postupom a musí byť účelné a efektívne, pričom všetky podmienky musia byť splnené súčasne (napr. rozsudok Najvyššieho správneho súdu Slovenskej republiky sp. zn. 2Sak/8/2023 z 31. júla 2023). Pri absencii niektorej z podmienok nemožno hovoriť o oprávnenom pozbavení osobnej slobody jednotlivca. Zaistenie má v zmysle prvej vety § 88 ods. 4 zákona č. 404/2011 Z. z. jednak trvať po „čas nevyhnutne potrebný“ a súčasne podľa § 90 ods. 1 písm. d) zákona č. 404/2011 Z. z. je policajný útvar povinný skúmať po celý čas zaistenia, či trvá účel zaistenia.“
   >
   > „Z citovaného zákonného ustanovenia vyplýva, že dôvodom predĺženia výkonu administratívneho vyhostenia musí byť buď nespolupráca zaisteného alebo nevydanie náhradného cestovného dokladu.“
-- *NSS SR* [6Szak/3/2024](https://obcan.justice.sk/content/public/item/4cb74f91-b681-42e1-850c-10c976b5d4cd) — 11. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Szak-3-2024.md)
+- *NSS SR* [6Szak/3/2024](https://obcan.justice.sk/content/public/item/4cb74f91-b681-42e1-850c-10c976b5d4cd) — 11. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Szak-3-2024.md) — **Zrušený rozsudok.** Ústavný súd SR ho nálezom II. ÚS 731/2025 z 20. mája 2026 zrušil a vec vrátil Najvyššiemu správnemu súdu SR na ďalšie konanie.
   > „Ide teda o veľmi citeľný zásah do jedného z najvýznamnejších práv jednotlivca. Takýto zásah môže byť prípustný len za prísne vymedzených podmienok definovaných nielen zákonom č. 404/ 2011 Z.z., ale predovšetkým ústavným poriadkom Slovenskej republiky. Krajnej povahy tohto inštitútu si bol napokon vedomý aj zákonodarca, a preto ustanovením § 88 ods. 4 zákona č. 404/2011 Z.z. (nadväzujúcim na obdobnú úpravu v článku 15 ods. 6 smernice Európskeho parlamentu a Rady 2008/115/ES zo 16. decembra 2008 o spoločných normách a postupoch členských štátov na účely návratu štátnych príslušníkov tretích krajín, ktorí sa neoprávnene zdržiavajú na ich území) striktne obmedzil dobu, po ktorú je možné cudzinca obmedziť na slobode najviac na šesť mesiacov“
+
+**Predĺženie zaistenia a reálna vyhliadka na vyhostenie**
+
+Citovaná časť bodu 46 sa končí pri šiestich mesiacoch. V ďalšej časti toho istého bodu súd skúmal predĺženie zaistenia. Podľa § 88 ods. 4 v znení účinnom 11. septembra 2024 mohlo predĺženie za zákonných podmienok prichádzať do úvahy pri nedostatočnej spolupráci cudzinca alebo pri nevydaní náhradného cestovného dokladu v určenej lehote. Celková doba predĺženia nesmela presiahnuť 12 mesiacov. Predĺženie bolo vylúčené pri rodine s deťmi alebo zraniteľnej osobe.
+
+V zrušenom rozsudku považoval kasačný súd námietku možného vrátenia do krajiny pôvodu cez tretí štát za predčasnú, keďže cieľová krajina ešte nebola ustálená (bod 47). Ústavný súd vysvetlil, prečo samotné oslovenie 55 krajín nestačilo. Nebolo jasné, kedy prídu odpovede ani ako sa zabezpečí ochrana pred priamym či reťazovým vrátením. V týchto okolnostiach chýbala reálna vyhliadka na vyhostenie a dostatočný právny základ na obmedzenie osobnej slobody.
+
+Ak je cieľová krajina zrejmá alebo sa po jej určení zmenili pomery, súd má pri preskúmaní zaistenia skúmať aj zásadu nenavrátenia. Môže tak urobiť aj bez návrhu zaisteného. Sťažovateľa pred vydaním nálezu prepustili. Ústavný súd preto nevyhovel návrhu na zákaz pokračovať v porušovaní jeho práv.
+
+*ÚS SR, nález II. ÚS 731/2025 z 20. 5. 2026, [ECLI:SK:USSR:2026:2.US.731.2025.1](https://www.ustavnysud.sk/docDownload/6fe7372d-bcb3-4eb6-bc30-3f7b5ae4c3d2), výroky 1, 2 a 4 a body 58 až 66.*
+
+**Hranice zovšeobecnenia pri riziku úteku.** Správny orgán odkázal na odsek 1 písm. a) bez rozlíšenia jeho dvoch bodov, pričom odôvodnenie nasvedčovalo inému účelu zaistenia. Najvyšší súd vytkol aj to, že orgán vychádzal zo správania iných cudzincov. Riziko úteku a obavu z marenia prípravy vyhostenia bolo potrebné posúdiť individuálne. Rozhodnutie o zaistení zrušil a vec vrátil na ďalšie konanie.
+
+*NS SR, rozsudok zo dňa 13. 8. 2014, [1Sža/23/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165983), ECLI:SK:NSSR:2014:7014200742.2.*
+
+**Kedy konkrétne správanie podporuje obavu z úteku.** V bodoch 23 až 28 súd porovnal pravdepodobnosť rôznych vysvetlení zistených skutočností. Pri posúdení rizika podľa odseku 2 zavážilo, že sťažovateľ už svojvoľne opustil zariadenie aj územie Slovenska, snažil sa zmariť prevoz a uviedol, že o azyl na Slovensku nemá záujem. Súd preto akceptoval individuálnu úvahu správneho orgánu o riziku úteku.
+
+*NS SR, rozsudok zo dňa 21. 11. 2019, [1Szak/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128396), ECLI:SK:NSSR:2019:7019200748.1.*
+
+**Rozsah vtedajšieho zrýchleného súdneho prieskumu.** Najvyšší súd pri výklade ods. 8 rozlišoval medzi rozhodnutím o zaistení alebo predĺžení jeho lehoty a neskorším rozhodnutím o tom, či účel zaistenia trvá. Pri druhom rozhodnutí potvrdil zastavenie súdneho konania a postúpenie veci nadriadenému správnemu orgánu. Zaoberal sa procesným postupom podľa vtedy účinného Občianskeho súdneho poriadku.
+
+*NS SR, uznesenie zo dňa 20. 1. 2015, [10Sža/3/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=165254), ECLI:SK:NSSR:2015:7014201429.1.*
 
 ### § 88a
 
@@ -277,6 +299,26 @@ Ustanovenie upravuje samostatný, prísnejší dôvodový režim zaistenia žiad
   > „Na druhej strane formulácia ustanovenia § 88a ods. 1 písm. d) zákona č. 404/2011 Z. z. obsahuje alternatívnu väzbu, teda potrebu zaistenia asociuje s ohrozovaním bezpečnosti štátu alebo verejného poriadku.“
 - *NS SR* [10Szak/12/2020](https://obcan.justice.sk/content/public/item/5aae782a-d6c8-4f1c-95f1-6af1de415da7) — 27. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Szak-12-2020.md)
   > „Rozhodnutie žalovaného nedáva odpoveď na základnú otázku týkajúcu sa dôvodov zaistenia sťažovateľa, t. j. ani odpoveď, či vôbec bol daný niektorý z dôvodov zaistenia vymedzený v § 88a ods. 1 písm. d) zákona č. 404/2011 Z. z. Nedostatky takéhoto charakteru nemožno považovať za formálne a odstrániteľné vady v zmysle § 230 ods. 1 písm. c) Správneho súdneho poriadku.“
+
+**Nevysvetlená potreba zaistenia po vstupnom pohovore.** Z rozhodnutia nebolo zrejmé, ktoré ďalšie skutočnosti treba po vstupnom pohovore zistiť a ktoré úkony nemožno vykonať bez zaistenia. Orgán nevysvetlil ani to, prečo nestačili miernejšie opatrenia. Súd poukázal na možnosť pobytu v azylovom zariadení bez priepustky. Rozhodnutie o zaistení zrušil, vec vrátil a nariadil bezodkladné prepustenie.
+
+*NS SR, rozsudok zo dňa 30. 3. 2016, [10SZa/8/2016](https://obcan.justice.sk/content/public/item/665e5cc7-6026-45aa-9c9f-1ec02e0ac014), ECLI:SK:NSSR:2016:1016200143.1.*
+
+**Účel zaistenia a dokazovanie o azyle.** Pri použití odseku 1 písm. b) súd vyžadoval, aby potrebné skutočnosti nebolo možné získať bez zaistenia a jeho účel nebolo možné dosiahnuť miernejšie. V tejto veci akceptoval konkrétne zistenia o riziku úteku. V bodoch 34 až 36 odlíšil posúdenie zákonnosti zaistenia od určovania jednotlivých úkonov dokazovania o azyle, ktoré patrilo migračnému úradu. Kasačnú sťažnosť zamietol.
+
+*NS SR, rozsudok zo dňa 21. 11. 2019, [1Szak/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128396), ECLI:SK:NSSR:2019:7019200748.1.*
+
+**Zisťovanie podkladov žiadosti o azyl a trvanie zaistenia.** V prípade žiadateľa vráteného na Slovensko ako do štátu príslušného na konanie o azyle súd akceptoval použitie vtedajšieho ods. 1 písm. b). Pri posúdení dĺžky zaistenia vychádzal z okolností, ktorými správny orgán odôvodnil nevyhnutný čas. Pripomenul aj povinnosť podľa § 90 ods. 1 písm. d) skúmať podmienky zaistenia v jeho priebehu.
+
+*NS SR, rozsudok zo dňa 2. 9. 2014, [1Sža/29/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165779), ECLI:SK:NSSR:2014:7014200848.1.*
+
+**Podozrenie, že žiadosť má oddialiť vyhostenie.** Pri uplatnení vtedajšieho ods. 1 písm. c) najvyšší súd poukázal na nemožnosť použiť miernejšie prostriedky a na potrebu dôvodného podozrenia zo snahy oddialiť alebo zmariť vyhostenie. Správny orgán vedel o úmysle požiadať o azyl, ale žiadateľa k dôvodom odchodu a žiadosti nevypočul. Pre záver o sledovanom účele mu tak chýbal skutkový podklad.
+
+*NS SR, rozsudok zo dňa 2. 9. 2014, [1Sža/31/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165883), ECLI:SK:NSSR:2014:7014200811.1.*
+
+**Verejný poriadok a uskutočniteľnosť vyhostenia.** Pri preskúmaní rozhodnutia z 20. januára 2015 súd vychádzal z dôvodu podľa vtedajšieho ods. 1 písm. d). Správny orgán odôvodňoval ohrozenie verejného poriadku konkrétnym konaním, za ktoré bol žiadateľ odsúdený. Úvahy o možnosti vykonať trest vyhostenia súd nepovažoval za zmenu dôvodu zaistenia. Uskutočniteľnosť vyhostenia bolo podľa neho potrebné aspoň predbežne zvážiť.
+
+*NS SR, rozsudok zo dňa 30. 3. 2015, [10Sža/14/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=165036), ECLI:SK:NSSR:2015:7015200150.1.*
 
 ### § 89
 
@@ -373,6 +415,14 @@ Ustanovenie rozdeľuje procesné a informačné povinnosti súvisiace so zaisten
   > „Najvyšší správny súd SR považuje na tomto mieste za dôležité zdôrazniť, že správny orgán má povinnosť zaoberať sa nie len v konaní o zaistení cudzinca podľa § 88 ods. 1 písm. b/ zákona zákona o pobyte cudzincov možnými prekážkami správneho vyhostenia, vycestovania alebo odovzdania tohto cudzinca podľa medzinárodnej zmluvy, ale je povinný ich skúmať po celý čas zaistenia (§ 90 ods. 1 písm. d/ zákona č. 404/2011 Z. z.). V takej situácii je povinný možné prekážky predbežne posúdiť a urobiť si úsudok o tom, či je správne vyhostenie, vycestovanie alebo odovzdanie cudzinca aspoň potenciálne možné. O zaistení cudzinca nemožno rozhodnúť, pokiaľ zákonný účel obmedzenia osobnej slobody cudzinca nebude pravdepodobne možné uskutočniť, rovnako tak nie je možné štátneho príslušníka tretej krajiny držať v zaistení, pokiaľ správny orgán počas zaistenia zistí, že zákonný účel obmedzenia osobnej slobody cudzinca nebude možné uskutočniť. Správny orgán je naopak povinný v takom prípade štátneho príslušníka tretej krajiny bezodkladne prepustiť zo zaistenia.“
 - *NS SR* [1Szak/19/2017](https://www.nsud.sk/data/att/b90/685928.75d230.pdf) — 15. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Szak-19-2017.md)
   > „Povinnosť žalovaného odôvodniť rozhodnutie o zaistení tiež z hľadiska účelnosti zaistenia nepochybne vyplýva z ustanovenia § 90 ods. 1 písm. d) zák. č. 404/2011 Z.z., podľa ktorého je policajný útvar povinný skúmať po celý čas zaistenia štátneho príslušníka tretej krajiny, či trvá účel zaistenia. Nielen počas trvania pozbavenia osobnej slobody, ale už od samotného počiatku, teda pri vydávaní takéhoto rozhodnutia musí, na základe doposiaľ zistených informácií a vykonaných úkonov zdôvodniť, na základe čoho sa domnieva, že bude možné účel zaistenia dosiahnuť.“
+
+**Rozhodnutie o žiadosti o preskúmanie ďalšieho trvania zaistenia.** Pri výklade ods. 1 písm. d) najvyšší súd spojil priebežnú kontrolu účelu zaistenia s právom zaistenej osoby požiadať o preskúmanie jeho dôvodnosti. Od správneho orgánu vyžadoval rozhodnutie s obsahovými náležitosťami. V posudzovanej veci takéto rozhodnutie vrátane poučenia o opravnom prostriedku existovalo.
+
+*NS SR, uznesenie zo dňa 20. 1. 2015, [10Sža/3/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=165254), ECLI:SK:NSSR:2015:7014201429.1.*
+
+**Kontrola ďalšieho trvania zaistenia po nevyužití pôvodného opravného prostriedku.** V bodoch 29 až 31 ústavný súd pripomenul povinnosť zariadenia podľa ods. 2 písm. d) a odlíšil ju od kontroly prvotného rozhodnutia. Najvyšší súd podmienil súdny prieskum ďalšieho trvania zaistenia využitím opravného prostriedku proti prvotnému rozhodnutiu. Ústavný súd v tom videl porušenie čl. 5 ods. 1 a 4 dohovoru a rozsudok sp. zn. 1 Sžz 12/2014 zrušil.
+
+*Ústavný súd SR, nález zo dňa 4. 7. 2017, [III. ÚS 206/2017](https://www.ustavnysud.sk/docDownload/6d8cd007-24ad-49fa-adb5-9d0290baec12).*
 
 ### § 91
 

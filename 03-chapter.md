@@ -110,6 +110,10 @@ Ustanovenie upravuje kritériá a procesné pravidlá rozhodovania o žiadosti o
   > „Ustanovenie § 33 ods. 6 písm. c) zákona č. 404/2011 Z. z. v znení účinnom v rozhodnom čase, zakladá pre policajný útvar imperatív zamietnuť žiadosť o udelenie prechodného pobytu, ak žiadateľ nespĺňa podmienky na udelenie prechodného pobytu. Prirodzene, podmienkou pre udelenie prechodného pobytu (v prípade žiadosti o jeho udelenie, a teda nie žiadosti o jeho obnovenie) „prvožiadateľovi“ nemôže byť splnenie kritérií splniteľných až osobou s udeleným prechodným pobytom za účelom podnikania“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 33 ods. 6 účinného v rozhodnom čase.
 
+**Pravosť výpisu a bezúhonnosť žiadateľa.** Najvyšší súd posudzoval dôvod podľa vtedajšieho § 33 ods. 6 písm. e) pri preskúmaní zrušenia prechodného pobytu na účel podnikania. Overením cez Interpol v Hanoji sa zistilo, že príslušný orgán výpis z registra trestov vôbec nevydal. Žalobcova bezúhonnosť nebola sporná. Ani nový pravý výpis však podľa súdu nemohol zvrátiť následky toho, že žalobca získal pobyt na základe falošného dokladu.
+
+*NS SR, rozsudok zo dňa 8. 6. 2017, [1Sža/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146261), ECLI:SK:NSSR:2017:8014201203.1.*
+
 ### § 34
 
 > Obnovenie prechodného pobytu
@@ -290,6 +294,10 @@ Osobitné ustanovenia o mobilite štátnych príslušníkov tretích krajín
 
 - *NS SR* [1Sža/2/2016](https://obcan.justice.sk/content/public/item/0caa0709-1c86-45a2-9b46-7382f16f7bf4) — 8. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sža-2-2016.md)
   > „Na námietku žalobcu, že správne orgány mali postupovať podľa § 36 ods. 2 zák. č. 404/2011 Z.z. odvolací súd uvádza, že uvedená námietka nebola dôvodná, nakoľko z prvostupňového rozhodnutia ako aj z preskúmavaného rozhodnutia vyplýva, že správne orgány v konaní postupovali v zmysle tohto namietaného ustanovenia a skúmali, či dôsledky zrušenia prechodného pobytu boli primerané dôvodu zrušenia prechodného pobytu (predloženie falošného výpisu z registra trestov) najmä s ohľadom na súkromný a rodinný život žalobcu.“
+
+**Primeranosť zrušenia pobytu a väzby maloletých detí.** Keď súd uznal dôvod na zrušenie pobytu podľa vtedajšieho § 36 ods. 1 písm. b) v spojení s § 33 ods. 6 písm. e), preskúmal aj námietku neprimeranosti podľa § 36 ods. 2. Žalobca poukazoval na stratu sociálnych väzieb svojich detí na Slovensku. Podľa súdu správne orgány vysvetlili, prečo vzhľadom na závažnosť získania pobytu pomocou falošného výpisu prevážil záujem na ochrane verejného poriadku. Zásah do súkromného a rodinného života v tomto prípade považoval za nevyhnutný aj podľa čl. 8 ods. 2 Dohovoru.
+
+*NS SR, rozsudok zo dňa 8. 6. 2017, [1Sža/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146261), ECLI:SK:NSSR:2017:8014201203.1.*
 
 ### § 36a
 
