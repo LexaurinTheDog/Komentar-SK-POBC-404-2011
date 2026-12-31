@@ -1,5 +1,17 @@
 # NSS SR 6Szak/3/2024
 
+**Zrušený rozsudok.** Ústavný súd SR ho nálezom II. ÚS 731/2025 z 20. mája 2026 zrušil a vec vrátil Najvyššiemu správnemu súdu SR na ďalšie konanie.
+
+**Predĺženie zaistenia a reálna vyhliadka na vyhostenie**
+
+Citovaná časť bodu 46 sa končí pri šiestich mesiacoch. V ďalšej časti toho istého bodu súd skúmal predĺženie zaistenia. Podľa § 88 ods. 4 v znení účinnom 11. septembra 2024 mohlo predĺženie za zákonných podmienok prichádzať do úvahy pri nedostatočnej spolupráci cudzinca alebo pri nevydaní náhradného cestovného dokladu v určenej lehote. Celková doba predĺženia nesmela presiahnuť 12 mesiacov. Predĺženie bolo vylúčené pri rodine s deťmi alebo zraniteľnej osobe.
+
+V zrušenom rozsudku považoval kasačný súd námietku možného vrátenia do krajiny pôvodu cez tretí štát za predčasnú, keďže cieľová krajina ešte nebola ustálená (bod 47). Ústavný súd vysvetlil, prečo samotné oslovenie 55 krajín nestačilo. Nebolo jasné, kedy prídu odpovede ani ako sa zabezpečí ochrana pred priamym či reťazovým vrátením. V týchto okolnostiach chýbala reálna vyhliadka na vyhostenie a dostatočný právny základ na obmedzenie osobnej slobody.
+
+Ak je cieľová krajina zrejmá alebo sa po jej určení zmenili pomery, súd má pri preskúmaní zaistenia skúmať aj zásadu nenavrátenia. Môže tak urobiť aj bez návrhu zaisteného. Sťažovateľa pred vydaním nálezu prepustili. Ústavný súd preto nevyhovel návrhu na zákaz pokračovať v porušovaní jeho práv.
+
+*ÚS SR, nález II. ÚS 731/2025 z 20. 5. 2026, ECLI:SK:USSR:2026:2.US.731.2025.1, výroky 1, 2 a 4 a body 58 až 66.*
+
 | | |
 |---|---|
 | Súd | Najvyšší správny súd Slovenskej republiky |
